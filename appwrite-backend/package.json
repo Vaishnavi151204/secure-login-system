@@ -1,0 +1,13 @@
+{
+  "name": "appwrite-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Provisioning + seed script for the Appwrite-backed implementation",
+  "scripts": {
+    "provision-and-seed": "node scripts/provision-and-seed.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "node-appwrite": "^13.0.0"
+  }
+}
